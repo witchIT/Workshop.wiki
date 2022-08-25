@@ -1,1 +1,2 @@
-the custom sidebar
+the custom sidebar:
+(blog.md)
